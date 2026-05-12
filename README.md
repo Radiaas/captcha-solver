@@ -16,7 +16,7 @@ pkg update && pkg upgrade -y
 pkg install git python opencv -y
 
 # Clone dari GitHub
-git clone https://github.com/Mugiono/captcha-solver.git
+git clone https://github.com/Radiaas/captcha-solver.git
 cd captcha-solver
 
 # Install dependencies
@@ -39,7 +39,7 @@ python captcha_solver.py
 adb devices
 
 # Clone repo
-git clone https://github.com/Mugiono/captcha-solver.git
+git clone https://github.com/Radiaas/captcha-solver.git
 cd captcha-solver
 
 # Install dependencies
