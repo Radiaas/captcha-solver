@@ -10,18 +10,24 @@ Bisa dijalankan langsung di **Termux** atau dari **PC via ADB**.
 ### 1. Install Termux
 Download [Termux dari F-Droid](https://f-droid.org/packages/com.termux/) (jangan dari Play Store, versi lama).
 
-### 2. Clone repo ini
+### 2. Clone repo & install
 ```bash
 pkg update && pkg upgrade -y
-pkg install git python opencv -y
+pkg install git python build-essential cmake libjpeg-turbo libpng -y
 
 # Clone dari GitHub
 git clone https://github.com/Radiaas/captcha-solver.git
 cd captcha-solver
 
-# Install dependencies
+# Install dependencies Python (opencv headless + numpy)
 pip install -r requirements.txt
 ```
+
+> **Kalau pip install error**, coba install manual:
+> ```bash
+> pip install numpy
+> pip install opencv-python-headless
+> ```
 
 ### 3. Jalankan
 ```bash
